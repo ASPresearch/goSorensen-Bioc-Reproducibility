@@ -1,0 +1,4 @@
+docker build `
+  -f "C:\Users\Usuario\Dropbox (Personal)\TreballsMeus\2025-07-goSorensenPackage\bioc_compare\Dockerfile.3.21" `
+  -t gosorensen-bioc:3.21 `
+  "C:\Users\Usuario\Dropbox (Personal)\TreballsMeus\2025-07-goSorensenPackage\bioc_compare"

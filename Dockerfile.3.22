@@ -1,0 +1,10 @@
+FROM bioconductor/bioconductor_docker:RELEASE_3_22
+
+RUN R -e "BiocManager::install(c('goSorensen','org.Hs.eg.db','GO.db'), ask=FALSE, update=FALSE)"
+
+## Execucio
+
+docker run --rm `
+  -v "C:\Users\Usuario\Dropbox (Personal)\TreballsMeus\2025-07-goSorensenPackage\bioc_compare:/work" `
+  gosorensen-bioc:3.22 `
+  Rscript --vanilla /work/compare_bioc_versions.R /work/results_3_22
